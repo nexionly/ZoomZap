@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZoomZap</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="icon.png" alt="ZoomZap Logo" class="logo">
+      <h1>ZoomZap</h1>
+    </header>
+    
+    <main>
+      <div class="status-card">
+        <span id="status-text">Active</span>
+        <label class="switch">
+          <input type="checkbox" id="enable-toggle">
+          <span class="slider round"></span>
+        </label>
+      </div>
+      
+      <p class="description">Automatically cleaning up your Zoom tabs.</p>
+    </main>
+    
+    <footer>
+      <button id="open-options">Settings</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

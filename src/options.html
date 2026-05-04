@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZoomZap Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="background-radial"></div>
+  <div class="container">
+    <header>
+      <img src="icon.png" alt="ZoomZap Logo" class="logo">
+      <h1>ZoomZap Settings</h1>
+    </header>
+
+    <main>
+      <section class="settings-group">
+        <div class="setting-item">
+          <div class="setting-info">
+            <h2>Enable Auto-Close</h2>
+            <p>Automatically close Zoom launch tabs after detection.</p>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="enabled">
+            <span class="slider round"></span>
+          </label>
+        </div>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <h2>Delay (Seconds)</h2>
+            <p>Wait buffer before closing the tab. 1s is recommended for speed.</p>
+          </div>
+          <div class="range-container">
+            <input type="range" id="delay" min="0" max="30" step="1" value="1">
+            <span id="delay-value">1s</span>
+          </div>
+        </div>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <h2>Post-Meeting Cleanup</h2>
+            <p>Automatically close 'postattendee' tabs after meetings end.</p>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="cleanPostAttendee">
+            <span class="slider round"></span>
+          </label>
+        </div>
+      </section>
+
+      <div id="save-status">Settings saved automatically</div>
+    </main>
+
+    <footer>
+      <p>&copy; 2024 ZoomZap • Keep your browser clutter-free.</p>
+    </footer>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
